@@ -797,16 +797,6 @@
       "url": "https://open.spotify.com/album/1aKNACxJIJD8o8j84vdqpm",
       "total_tracks": 1
     },
-    "1tHG3rISWudn1FJoDjV56d": {
-      "id": "1tHG3rISWudn1FJoDjV56d",
-      "name": "Company",
-      "artist": "Clean Bandit",
-      "type": "single",
-      "release_date": "2026-09-17",
-      "release_date_precision": "day",
-      "url": "https://open.spotify.com/album/1tHG3rISWudn1FJoDjV56d",
-      "total_tracks": 1
-    },
     "5tTVErPEf0dIdLB5kI8oqA": {
       "id": "5tTVErPEf0dIdLB5kI8oqA",
       "name": "Tear It Down",
@@ -825,16 +815,6 @@
       "release_date": "2026-09-18",
       "release_date_precision": "day",
       "url": "https://open.spotify.com/album/5sW4mHXlHqny4w0d7ylyUi",
-      "total_tracks": 1
-    },
-    "0CkBYPmr1j7EEWSQMHDBLg": {
-      "id": "0CkBYPmr1j7EEWSQMHDBLg",
-      "name": "Sexy Magic (from GTAVI: The Album)",
-      "artist": "CA7RIEL & Paco Amoroso",
-      "type": "single",
-      "release_date": "2026-09-17",
-      "release_date_precision": "day",
-      "url": "https://open.spotify.com/album/0CkBYPmr1j7EEWSQMHDBLg",
       "total_tracks": 1
     },
     "59OKhlswkcqAh5crQwSRlC": {
@@ -3388,6 +3368,7 @@
     "6P5NO5hzJbuOqSdyPB7SJM",
     "6PCEjMwZEdp6lUJv7z2prW",
     "6PfSUFtkMVoDkx4MQkzOi3",
+    "6Ph2mPbOFd0FF9rSyMVeUc",
     "6PvvGcCY2XtUcSRld1Wilr",
     "6TVVIyd0fsRDGg6WzHKyTP",
     "6VuMaDnrHyPL1p4EHjYLi7",
@@ -3515,6 +3496,7 @@
     "19cu33f4nHMSR9WtwCjDVS",
     "19i6IGxOToyYdRQl9PkGlt",
     "19pZjwCmMTawUD0Lq21XOs",
+    "1AIeCVibtMqo2d1nWnGlTX",
     "1AhPEMq3UKAxsOzzC58SD4",
     "1AmI2JkYhtQj1ZrswQBMcw",
     "1Aye7tEOHfJ3hDJIeJFggF",
@@ -3537,6 +3519,7 @@
     "1TZUQVQW6dMSdqexGLBdwq",
     "1V8Qu6CwkBfYucnCWxynq8",
     "1Wk6eSW2NPlNyjfydU8Jrq",
+    "1XSO3UTv1hWYgNdjHJs5mQ",
     "1aKNACxJIJD8o8j84vdqpm",
     "1c6ekahFJFAI8yuAhwGvkx",
     "1dFe1NcQau71SxRX02Gapp",
@@ -3721,6 +3704,7 @@
     "46Xg3GoIYnoRbSmMpBxF0Z",
     "46mmzxXIthz1rvA53mQsY1",
     "48IoD6wUziva5gklVyUPBr",
+    "492wzGpdeiflu4IFgjBMWR",
     "4AoTQB7rFy5beg3xFDsY1v",
     "4BKNpqrUgWxpA1d8u5e95j",
     "4BP7yEXI97xJV4OjXdRSVE",
@@ -3758,6 +3742,7 @@
     "4iOj6nJVkB4K9nbfLFIHC0",
     "4jE2JdpnIxJ6u9x8OxUXHY",
     "4kJZmSEng4GDZEtZOQIpCP",
+    "4kxsZ7Z39C7bj9MddiQsjt",
     "4m6GR6j3TuDoLYrRl6CzvE",
     "4mrKh7mjgcuDOpoLP8oXTx",
     "4o7H2YxsDqUqY8T4egTNex",
