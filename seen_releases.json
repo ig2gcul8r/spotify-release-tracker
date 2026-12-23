@@ -976,7 +976,7 @@
     "2pMOWlF8r0xfUkrloQEO49": {
       "id": "2pMOWlF8r0xfUkrloQEO49",
       "name": "Love Triangle",
-      "artist": "SebastiAn",
+      "artist": "Angèle",
       "type": "single",
       "release_date": "2026-09-29",
       "release_date_precision": "day",
@@ -3127,7 +3127,12 @@
     }
   },
   "first_run_done": true,
-  "cycle_checked": [],
+  "cycle_checked": [
+    "0xj0ImQUd00Ed8Xzwr0u3L",
+    "1gR0gsQYfi6joyO1dlp76N",
+    "3QVolfxko2UyCOtexhVTli",
+    "5aCs1cmbReUSJ4K9SuOYCx"
+  ],
   "playlist_id": "10j7gNDPw1Yj2EI9v6f7DZ",
   "playlist_synced_ids": [
     "0118dFLiqWNETrQWSpJ7CB",
@@ -3384,6 +3389,7 @@
     "3Ly0mmjvfZ1I9ICjEWq7KH",
     "3Nh4rpuc89IR3kyH0yGGKg",
     "3NxKJiRAZkeZTJ6JvcHK0b",
+    "3PtsVImJvWzoEeaCZJA0r4",
     "3Q32GpPdn7pvXv3H4iDTnr",
     "3RCFtDcQjWusmvFTYAfRlU",
     "3SUXY9Jk2CDFIkN6eZS4No",
